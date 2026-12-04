@@ -2,12 +2,13 @@ import * as Y from "yjs";
 
 export const ydoc = new Y.Doc();
 
-// Legacy array: preserves discoveries already stored locally
+// Discoveries
 export const legacyDiscoveries = ydoc.getArray("discoveries");
-
-// New map: one entry per discovery ID
 export const discoveries = ydoc.getMap("discoveriesById");
 
+// Other shared museum data
 export const exhibitions = ydoc.getArray("exhibitions");
-
 export const votes = ydoc.getArray("votes");
+
+// Live activity feed
+export const activities = ydoc.getArray("activities");
